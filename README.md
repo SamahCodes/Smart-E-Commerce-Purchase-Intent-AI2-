@@ -2,7 +2,7 @@
 
 **An End-to-End Full-Stack Machine Learning Application for Predicting Online Shopping Purchase Intent.**
 
-\<p align="center">   A machine learning-powered web application that analyzes online shopping session behavior, predicts purchase likelihood, and provides meaningful insights through an interactive dashboard. \</p>
+   A machine learning-powered web application that analyzes online shopping session behavior, predicts purchase likelihood, and provides meaningful insights through an interactive dashboard. 
 ---
 ## 📌 Video Link 
 https://drive.google.com/file/d/1NdmX--qO9g6asrAo_yn29D8gzd04k-oB/view?usp=sharing
